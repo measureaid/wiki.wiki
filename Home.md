@@ -1,1 +1,2 @@
-Welcome to the wiki wiki!
+메져에이드 업무용 위키입니다
+===
